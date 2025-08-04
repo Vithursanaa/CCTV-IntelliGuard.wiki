@@ -16,4 +16,5 @@ And I run a few basic codes related to OpenCV.
 1. Drawing a Red Circle on a Black Background
 2. Read images
 3. Read videos
+
 I haven't downloaded FFmpeg yet. Now I plan to rely on only OpenCV. If in the future (after checking the Raspberry Pi) needed, then I will only plan to install and work with that.
