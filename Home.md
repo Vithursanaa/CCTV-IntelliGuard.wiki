@@ -10,7 +10,7 @@ This week I asked Sulochana madam for a Raspberry Pi and the permission to acces
 So I went and asked him. He told me that I can't access the DVR of the intelligence lab because that DVR is for many CCTVs, and he suggested using the IoT lab CCTV and DVR for that, but I have to ask permission from Kutila Sir. And he said he has to search if any raspberry is available in working condition.
 
 Week-03 -->
-I didn't get raspberry pie, and I couldn't meet Kutila Sir.
+I didn't get a Raspberry Pi, and I couldn't meet Kutila Sir.
 I install OpenCV and relevant libraries.
 And I run a few basic codes related to OpenCV.
 1. Drawing a Red Circle on a Black Background
@@ -18,3 +18,6 @@ And I run a few basic codes related to OpenCV.
 3. Read videos
 
 I haven't downloaded FFmpeg yet. Now I plan to rely on only OpenCV. If in the future (after checking the Raspberry Pi) needed, then I will only plan to install and work with that.
+
+Week-04 -->
+I got a Raspberry Pi and the permission and the access to the IoT lab.
