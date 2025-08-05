@@ -1,0 +1,1 @@
+ YOLOv8n model (n stands for "nano", lightweight, CPU-friendly)
